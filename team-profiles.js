@@ -19,6 +19,7 @@ const teamProfiles = [
     id: "angela-leigh",
     role: "Vice President",
     name: "Angella Leigh",
+    photo: "assets/angella-leigh.jpg",
     bio: "Angella has a background in software engineering and business support. She has served as a judge at Freetown Pitch Night.",
     summary: "Supports the president and coordinates chapter plans.",
     responsibilities: "Works with the president and leadership team to coordinate chapter plans and leads when the president is unavailable.",
