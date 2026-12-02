@@ -98,6 +98,7 @@ const teamProfiles = [
     role: "Programs & Events Lead",
     portfolioLead: true,
     name: "Hildin Mariama Sesay",
+    photo: "assets/hildin-mariama-sesay.png",
     summary: "Helps plan WiCyS Sierra Leone programs and events.",
     responsibilities: "Plans the activity calendar and coordinates workshops, events, and outreach.",
     linkedin: "https://www.linkedin.com/in/hildin-mariama-sesay-709079264/",
