@@ -30,6 +30,7 @@ const teamProfiles = [
     id: "isata-mumeni-bah",
     role: "Secretary",
     name: "Isata Mumeni Bah",
+    photo: "assets/isata-mumeni-bah.jpg",
     bio: "Isata has professional experience with One Deen SL, a technology services company in Sierra Leone.",
     summary: "Keeps the chapter’s records and tracks decisions.",
     responsibilities: "Maintains chapter records and documents meetings, decisions, and action items.",
