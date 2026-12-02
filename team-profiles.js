@@ -108,6 +108,7 @@ const teamProfiles = [
     role: "Founder and Former President",
     status: "Non-executive advisory role",
     name: "Zainab Jalloh",
+    photo: "assets/zainab-jalloh.png",
     summary: "Co-founder who advises the affiliate leadership team.",
     bio: "Zainab co-founded WiCyS Sierra Leone, previously served as President, and now serves as Chapter Advisor.",
     responsibilities: "Provides continuity and shares institutional knowledge with the leadership team.",
