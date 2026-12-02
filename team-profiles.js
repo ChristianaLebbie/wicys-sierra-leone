@@ -40,6 +40,7 @@ const teamProfiles = [
     formerRole: "Public Relations Officer",
     role: "Treasurer and Co-Founder",
     name: "Isatu Magdalene Kamara",
+    photo: "assets/isatu-magdalene-kamara.png",
     bio: "Isatu co-founded WiCyS Sierra Leone, previously served as Public Relations Officer (PRO), and now serves as Treasurer. She attended the University of Makeni and lists experience with Ubuntu Technology Afrika (Vitaly).",
     summary: "Supports budgeting and financial reporting for the affiliate.",
     responsibilities: "Coordinates activity budgets and financial reporting under WiCyS Global procedures.",
