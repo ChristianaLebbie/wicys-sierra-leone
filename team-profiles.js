@@ -41,6 +41,7 @@ const teamProfiles = [
     id: "eddie-joe-vamboi",
     role: "Treasurer and Co-Founder",
     name: "Eddie Joe Vamboi",
+    photo: "assets/eddie-joe-vamboi.jpg",
     summary: "Oversees chapter budgeting and financial reporting.",
     bio: "Eddie co-founded WiCyS Sierra Leone and has returned to serve as Treasurer. He worked as a UNICEF Innovation Officer, where he co-led work on the Learning Passport platform.",
     responsibilities: "Coordinates activity budgets and financial reporting under WiCyS Global procedures.",
